@@ -1,0 +1,27 @@
+{
+  "name": "thomyorke",
+  "version": "1.0.0",
+  "description": "nice dream",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jsonfile": "^6.1.0",
+    "moment": "^2.31.0",
+    "random": "^4.1.0",
+    "simple-git": "^3.36.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haseeb45555/Games.git"
+  },
+  "bugs": {
+    "url": "https://github.com/haseeb45555/Games/issues"
+  },
+  "homepage": "https://github.com/haseeb45555/Games#readme"
+}
